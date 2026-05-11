@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Strong Women Community — Empowering parents of children with autism">
+  <rect width="1200" height="630" fill="#fdfaf5"/>
+  <text x="80" y="120" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="600" letter-spacing="6" fill="#7a9472">BELLFLOWER · CALIFORNIA · 501(c)(3)</text>
+  <text x="80" y="260" font-family="Cormorant Garamond, Georgia, serif" font-size="98" font-weight="500" fill="#2a2520">Strong Women</text>
+  <text x="80" y="350" font-family="Cormorant Garamond, Georgia, serif" font-size="98" font-weight="500" fill="#2a2520">Community</text>
+  <path d="M80 430 C 220 380, 380 440, 540 410 S 820 390, 1000 440" stroke="#7a9472" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.7"/>
+  <text x="80" y="520" font-family="Cormorant Garamond, Georgia, serif" font-size="36" font-style="italic" fill="#6b6157">Empowering parents of children with autism.</text>
+  <text x="80" y="582" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="400" fill="#6b6157">Fortaleciendo a los padres de niños con autismo.</text>
+</svg>
